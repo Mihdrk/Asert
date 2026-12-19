@@ -4,7 +4,7 @@ import android.media.AudiFormat
 import android.media.AudioTrack
 import android.os.Bundle
 import android.view.Gravity
-import android.viewTextView
+import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 import kotlin.math.sin
 
