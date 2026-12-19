@@ -21,7 +21,7 @@ class MainActivity : AppCompatActivity() {
         setContentView(tv)
         playBeep()
     }
-    private fun playBeen() {
+    private fun playBeep() {
         track?.stop()
         track?.release()
         val sampleRate = 22050
